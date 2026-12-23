@@ -1,0 +1,1369 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>日日煮夫｜把健康，變成每天的習慣</title>
+  <meta name="description" content="日日煮夫健康餐盒｜台北市中山區。約 10 種蔬菜、6 種雜糧、多樣優質蛋白質，透明標示熱量與蛋白質。逛逛日常飲食看板，輕鬆挑選今天的一餐。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FAF8F4;
+      --surface: #FFFFFF;
+      --surface-warm: #F3EFE6;
+      --ink: #2A2925;
+      --ink-muted: #666259;
+      --ink-light: #8C877C;
+      --forest: #2F4838;
+      --forest-hover: #23372A;
+      --forest-soft: #E5ECE7;
+      --gold: #CCAB56;
+      --gold-deep: #967527;
+      --gold-soft: #F7F1DF;
+      --line: #E6E0D4;
+      --line-strong: #D4CBB8;
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --shadow-sm: 0 2px 10px rgba(42, 41, 37, 0.04);
+      --shadow-md: 0 10px 30px rgba(42, 41, 37, 0.07);
+      --font-sans: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-serif: "Noto Serif TC", Georgia, serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 72px;
+    }
+    @media (min-width: 768px) {
+      body { padding-bottom: 0; }
+    }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+
+    .container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .promo-bar {
+      background: var(--forest);
+      color: #F6F3EC;
+      font-size: 13px;
+      text-align: center;
+      padding: 9px 16px;
+      letter-spacing: 0.02em;
+    }
+    .promo-bar strong { color: #EAD393; font-weight: 600; }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250, 248, 244, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand img {
+      width: 44px;
+      height: 44px;
+      object-fit: contain;
+    }
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+    .brand-name {
+      font-family: var(--font-serif);
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--ink);
+    }
+    .brand-sub {
+      font-size: 11px;
+      color: var(--ink-muted);
+      letter-spacing: 0.04em;
+    }
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 26px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink-muted);
+    }
+    .nav-links a:hover { color: var(--forest); }
+    @media (min-width: 900px) {
+      .nav-links { display: flex; }
+    }
+    .header-cta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 999px;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+    .btn-primary {
+      background: var(--forest);
+      color: #FFFFFF;
+    }
+    .btn-primary:hover {
+      background: var(--forest-hover);
+      transform: translateY(-1px);
+    }
+    .btn-line {
+      background: #1C7C47;
+      color: #FFFFFF;
+    }
+    .btn-line:hover {
+      background: #156237;
+      transform: translateY(-1px);
+    }
+    .btn-outline {
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--line-strong);
+    }
+    .btn-outline:hover {
+      border-color: var(--forest);
+      color: var(--forest);
+    }
+    .btn-gold {
+      background: var(--gold-soft);
+      color: var(--gold-deep);
+      border: 1px solid rgba(204, 171, 86, 0.45);
+    }
+    .btn-gold:hover { background: #EFE4C4; }
+    .btn-sm { padding: 7px 14px; font-size: 13px; }
+    .btn-lg { padding: 13px 24px; font-size: 15px; }
+
+    .hero { padding: 36px 0 54px; }
+    @media (min-width: 900px) {
+      .hero { padding: 54px 0 70px; }
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+    @media (min-width: 900px) {
+      .hero-grid {
+        grid-template-columns: 1.05fr 0.95fr;
+        gap: 48px;
+      }
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--gold-deep);
+      background: var(--gold-soft);
+      padding: 5px 12px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+      margin-bottom: 16px;
+    }
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(30px, 4.4vw, 46px);
+      line-height: 1.25;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: var(--ink);
+      margin-bottom: 16px;
+    }
+    .hero h1 .accent {
+      color: var(--forest);
+      position: relative;
+      display: inline-block;
+    }
+    .hero h1 .accent::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 4px;
+      height: 8px;
+      background: rgba(204, 171, 86, 0.35);
+      z-index: -1;
+      border-radius: 4px;
+    }
+    .hero-lead {
+      font-size: 16px;
+      color: var(--ink-muted);
+      max-width: 520px;
+      margin-bottom: 24px;
+    }
+    .hero-facts {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 26px;
+      max-width: 520px;
+    }
+    .fact-pill {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 12px;
+    }
+    .fact-pill .num {
+      font-family: var(--font-serif);
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--forest);
+      line-height: 1.2;
+    }
+    .fact-pill .lbl {
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .hero-note {
+      font-size: 12.5px;
+      color: var(--ink-light);
+    }
+
+    .hero-visual {
+      display: grid;
+      grid-template-columns: 1.22fr 0.78fr;
+      gap: 12px;
+    }
+    .hero-photo-main {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      aspect-ratio: 4 / 4.3;
+      box-shadow: var(--shadow-md);
+      background: var(--surface-warm);
+    }
+    .hero-photo-main img,
+    .hero-photo-sub img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .hero-photo-stack {
+      display: grid;
+      grid-template-rows: 1fr 1fr;
+      gap: 12px;
+    }
+    .hero-photo-sub {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      background: var(--surface-warm);
+    }
+    .photo-caption {
+      position: absolute;
+      left: 10px;
+      right: 10px;
+      bottom: 10px;
+      background: rgba(250, 248, 244, 0.92);
+      backdrop-filter: blur(6px);
+      padding: 7px 11px;
+      border-radius: 10px;
+      font-size: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+    .photo-caption strong { font-weight: 600; color: var(--ink); }
+    .photo-caption span { color: var(--forest); font-weight: 600; font-size: 11.5px; white-space: nowrap; }
+
+    .section { padding: 64px 0; }
+    .section-warm {
+      background: var(--surface-warm);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .section-head {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 30px;
+    }
+    @media (min-width: 768px) {
+      .section-head.row {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+      }
+    }
+    .section-kicker {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--gold-deep);
+      text-transform: uppercase;
+    }
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(24px, 3vw, 32px);
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.3;
+    }
+    .section-desc {
+      font-size: 15px;
+      color: var(--ink-muted);
+      max-width: 620px;
+    }
+
+    .board-tabs {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+    @media (min-width: 768px) {
+      .board-tabs { grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    }
+    .board-tab {
+      text-align: left;
+      background: var(--surface);
+      border: 1.5px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      transition: all 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .board-tab:hover { border-color: var(--gold); }
+    .board-tab.active {
+      background: var(--forest);
+      border-color: var(--forest);
+      color: #FFFFFF;
+      box-shadow: var(--shadow-md);
+    }
+    .board-tab .tab-num {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--gold-deep);
+    }
+    .board-tab.active .tab-num { color: #EAD393; }
+    .board-tab .tab-title {
+      font-family: var(--font-serif);
+      font-size: 17px;
+      font-weight: 700;
+    }
+    .board-tab .tab-sub { font-size: 12.5px; color: var(--ink-muted); }
+    .board-tab.active .tab-sub { color: rgba(255, 255, 255, 0.78); }
+
+    .board-panel {
+      display: none;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+      animation: fadeIn 0.25s ease;
+    }
+    @media (min-width: 768px) {
+      .board-panel { padding: 32px; }
+    }
+    .board-panel.active { display: block; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .board-grid-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+    @media (min-width: 900px) {
+      .board-grid-2 { grid-template-columns: 1.05fr 0.95fr; gap: 32px; }
+    }
+
+    .rhythm-steps {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin: 16px 0 20px;
+    }
+    @media (min-width: 600px) {
+      .rhythm-steps { grid-template-columns: repeat(3, 1fr); }
+    }
+    .rhythm-step {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 14px;
+    }
+    .rhythm-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--forest);
+      color: #FFF;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .rhythm-step h4 { font-size: 14.5px; font-weight: 700; margin-bottom: 4px; }
+    .rhythm-step p { font-size: 12.5px; color: var(--ink-muted); line-height: 1.5; }
+
+    .staple-pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 18px; }
+    .pill-btn {
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      background: var(--bg);
+      border: 1px solid var(--line-strong);
+      color: var(--ink-muted);
+      transition: all 0.18s ease;
+    }
+    .pill-btn:hover { border-color: var(--forest); color: var(--forest); }
+    .pill-btn.active { background: var(--forest); border-color: var(--forest); color: #FFF; }
+
+    .curve-card {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .curve-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .curve-tag {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--forest-soft);
+      color: var(--forest);
+    }
+    .curve-svg-wrap {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 14px 12px 8px;
+    }
+    .curve-legend {
+      display: flex;
+      gap: 16px;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      margin-top: 6px;
+      flex-wrap: wrap;
+    }
+    .dot {
+      display: inline-block;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      margin-right: 5px;
+      vertical-align: middle;
+    }
+    .disclaimer { font-size: 12px; color: var(--ink-light); margin-top: 10px; }
+
+    .protein-scenarios {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    @media (min-width: 768px) {
+      .protein-scenarios { grid-template-columns: repeat(4, 1fr); }
+    }
+    .scenario-btn {
+      text-align: left;
+      padding: 14px;
+      border-radius: var(--radius-sm);
+      background: var(--bg);
+      border: 1.5px solid var(--line);
+      transition: all 0.18s ease;
+    }
+    .scenario-btn:hover { border-color: var(--gold); }
+    .scenario-btn.active { background: var(--forest-soft); border-color: var(--forest); }
+    .scenario-btn .s-range { font-size: 12px; font-weight: 700; color: var(--gold-deep); }
+    .scenario-btn .s-title { font-size: 14.5px; font-weight: 700; color: var(--ink); margin: 2px 0; }
+    .scenario-btn .s-desc { font-size: 12px; color: var(--ink-muted); }
+
+    .protein-bars { display: flex; flex-direction: column; gap: 8px; }
+    .p-bar-row {
+      display: grid;
+      grid-template-columns: 142px 1fr 56px;
+      align-items: center;
+      gap: 12px;
+      padding: 7px 10px;
+      border-radius: 10px;
+      background: var(--bg);
+      border: 1px solid transparent;
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+    .p-bar-row:hover { border-color: var(--line-strong); }
+    .p-bar-row.highlight {
+      background: var(--forest-soft);
+      border-color: rgba(47, 72, 56, 0.35);
+    }
+    .p-bar-name { font-size: 13px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .p-bar-track { height: 10px; background: #E8E3D8; border-radius: 999px; overflow: hidden; }
+    .p-bar-fill { height: 100%; border-radius: 999px; background: var(--gold); transition: width 0.35s ease; }
+    .p-bar-row.highlight .p-bar-fill { background: var(--forest); }
+    .p-bar-val { font-size: 12.5px; font-weight: 700; text-align: right; color: var(--forest); }
+
+    .habit-pillars { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .pillar-card {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 16px;
+    }
+    .pillar-card .p-kicker { font-size: 11.5px; font-weight: 700; color: var(--gold-deep); margin-bottom: 4px; }
+    .pillar-card h4 { font-size: 15px; font-weight: 700; margin-bottom: 4px; }
+    .pillar-card p { font-size: 12.5px; color: var(--ink-muted); }
+
+    .combo-box {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .combo-box label { display: block; font-size: 12.5px; font-weight: 700; color: var(--ink-muted); margin-bottom: 6px; }
+    .combo-select {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--line-strong);
+      background: var(--surface);
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--ink);
+    }
+    .combo-summary {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 14px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .combo-price { font-family: var(--font-serif); font-size: 24px; font-weight: 700; color: var(--forest); }
+
+    .menu-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .filter-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+    .filter-tab {
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 600;
+      background: var(--surface);
+      border: 1px solid var(--line-strong);
+      color: var(--ink-muted);
+      transition: all 0.18s ease;
+    }
+    .filter-tab:hover { border-color: var(--forest); color: var(--forest); }
+    .filter-tab.active { background: var(--forest); border-color: var(--forest); color: #FFFFFF; }
+    .active-board-banner {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--forest-soft);
+      border: 1px solid rgba(47, 72, 56, 0.25);
+      border-radius: var(--radius-sm);
+      padding: 10px 16px;
+      margin-bottom: 20px;
+      font-size: 13.5px;
+      color: var(--forest);
+    }
+    .active-board-banner.show { display: flex; flex-wrap: wrap; }
+
+    .menu-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
+    @media (min-width: 640px) { .menu-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 1024px) { .menu-grid { grid-template-columns: repeat(3, 1fr); } }
+
+    .meal-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+      cursor: pointer;
+    }
+    .meal-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: var(--gold); }
+    .meal-card.matched { border: 2px solid var(--forest); box-shadow: 0 8px 24px rgba(47, 72, 56, 0.12); }
+    .meal-img-wrap { position: relative; aspect-ratio: 4 / 3; background: var(--surface-warm); overflow: hidden; }
+    .meal-img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.35s ease; }
+    .meal-card:hover .meal-img-wrap img { transform: scale(1.03); }
+    .meal-cat-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(250, 248, 244, 0.92);
+      color: var(--ink);
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      backdrop-filter: blur(4px);
+    }
+    .meal-body { padding: 16px 18px 18px; display: flex; flex-direction: column; flex: 1; gap: 8px; }
+    .meal-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+    .meal-title { font-family: var(--font-serif); font-size: 18px; font-weight: 700; line-height: 1.3; }
+    .meal-price { font-size: 18px; font-weight: 700; color: var(--forest); white-space: nowrap; }
+    .meal-macros { display: flex; flex-wrap: wrap; gap: 6px; }
+    .macro-chip { font-size: 12px; font-weight: 600; padding: 3px 9px; border-radius: 6px; background: var(--forest-soft); color: var(--forest); }
+    .macro-chip.kcal { background: var(--surface-warm); color: var(--ink-muted); }
+    .meal-desc { font-size: 13.5px; color: var(--ink-muted); flex: 1; }
+    .meal-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 10px;
+      border-top: 1px solid var(--line);
+      font-size: 12px;
+      color: var(--ink-light);
+    }
+    .meal-foot .cta-text { color: var(--forest); font-weight: 600; }
+
+    .simple-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    @media (min-width: 768px) { .simple-grid { grid-template-columns: repeat(2, 1fr); } }
+    .simple-group {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 20px 22px;
+    }
+    .simple-group h3 { font-family: var(--font-serif); font-size: 18px; margin-bottom: 4px; }
+    .simple-group .sub { font-size: 12.5px; color: var(--ink-muted); margin-bottom: 14px; }
+    .simple-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 9px 0;
+      border-bottom: 1px dashed var(--line);
+      font-size: 14px;
+      gap: 12px;
+    }
+    .simple-row:last-child { border-bottom: none; }
+    .sold-tag {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 4px;
+      background: #EFEAE0;
+      color: var(--ink-light);
+      margin-left: 6px;
+    }
+
+    .info-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
+    @media (min-width: 900px) { .info-grid { grid-template-columns: 1fr 1.15fr; } }
+    .info-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 24px 26px;
+    }
+    .info-card h3 { font-family: var(--font-serif); font-size: 20px; margin-bottom: 16px; }
+    .info-list { display: flex; flex-direction: column; gap: 12px; font-size: 14.5px; }
+    .info-row { display: grid; grid-template-columns: 88px 1fr; gap: 10px; }
+    .info-row .k { color: var(--ink-light); font-weight: 600; }
+    .delivery-table { width: 100%; border-collapse: collapse; font-size: 13.5px; margin-top: 10px; }
+    .delivery-table th, .delivery-table td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); }
+    .delivery-table th { color: var(--ink-muted); font-weight: 600; background: var(--bg); }
+
+    .site-footer { background: var(--forest); color: #EFECE5; padding: 48px 0 36px; }
+    .footer-inner { display: flex; flex-direction: column; gap: 24px; }
+    @media (min-width: 768px) {
+      .footer-inner { flex-direction: row; justify-content: space-between; align-items: center; }
+    }
+    .footer-brand { display: flex; align-items: center; gap: 14px; }
+    .footer-brand img {
+      width: 52px;
+      height: 52px;
+      background: rgba(250, 248, 244, 0.96);
+      border-radius: 50%;
+      padding: 4px;
+    }
+    .footer-quote { font-family: var(--font-serif); font-size: 18px; color: #EAD393; }
+    .footer-meta {
+      font-size: 12.5px;
+      color: rgba(239, 236, 229, 0.72);
+      margin-top: 24px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(28, 27, 24, 0.56);
+      backdrop-filter: blur(4px);
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-dialog {
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      max-width: 540px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.22);
+      position: relative;
+    }
+    .modal-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: rgba(250, 248, 244, 0.92);
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 2;
+    }
+    .modal-img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; background: var(--surface-warm); }
+    .modal-content { padding: 22px 24px 24px; }
+    .modal-options-box {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      margin: 14px 0;
+      font-size: 13px;
+    }
+    .modal-options-box h5 { font-size: 12.5px; color: var(--ink-muted); margin-bottom: 6px; }
+    .opt-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .opt-tag { background: var(--surface); border: 1px solid var(--line-strong); border-radius: 6px; padding: 3px 9px; font-size: 12px; }
+
+    .mobile-order-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 60;
+      background: rgba(250, 248, 244, 0.96);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid var(--line);
+      padding: 10px 14px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    @media (min-width: 768px) { .mobile-order-bar { display: none; } }
+
+    /* Polish fixes for mobile header, photo captions & anchor scroll offset */
+    .section { scroll-margin-top: 74px; }
+    .brand-name, .brand-sub { white-space: nowrap; }
+    @media (max-width: 767px) {
+      .header-cta .btn-primary { display: none; }
+      .header-inner { height: 60px; }
+      .hero-visual { grid-template-columns: 1fr; }
+      .hero-photo-main { aspect-ratio: 16 / 11; }
+      .hero-photo-stack { grid-template-rows: auto; grid-template-columns: 1fr 1fr; }
+      .hero-photo-sub { aspect-ratio: 1 / 1; }
+    }
+    .hero-photo-sub .photo-caption {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 1px;
+      padding: 6px 9px;
+      font-size: 11.5px;
+    }
+    .hero-photo-sub .photo-caption strong {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <div class="promo-bar">
+    新會員註冊禮：完成註冊贈 <strong>2 張 $30 折扣券</strong>（單筆滿 $200 即可折抵）｜晴光市場周邊 1 公里滿 $240 免運
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <img src="assets/logo.png" alt="日日煮夫 Logo" />
+        <div class="brand-text">
+          <span class="brand-name">日日煮夫</span>
+          <span class="brand-sub">好好吃飯・日日健康</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="主導覽">
+        <a href="#boards">日常飲食看板</a>
+        <a href="#menu">真實菜單</a>
+        <a href="#info">外送與自取</a>
+      </nav>
+      <div class="header-cta">
+        <a href="https://lin.ee/i9LHHXV" target="_blank" rel="noopener" class="btn btn-line btn-sm">手機 LINE 訂餐</a>
+        <a href="https://imenu.com.tw/SMOKO" target="_blank" rel="noopener" class="btn btn-primary btn-sm">電腦版訂餐</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">台北市中山區・在地營運 8 年</div>
+          <h1>把健康，<br />變成<span class="accent">每天的習慣</span>。</h1>
+          <p class="hero-lead">
+            健康飲食不用極端，也不該是壓力。日日煮夫用原型食材、少油少鹽烹調，幫你把蔬菜、雜糧與蛋白質配成一份吃得飽、明天還會想吃的日常餐盒。
+          </p>
+          <div class="hero-facts">
+            <div class="fact-pill">
+              <div class="num">約 10 種</div>
+              <div class="lbl">當季蔬菜搭配</div>
+            </div>
+            <div class="fact-pill">
+              <div class="num">6 種雜糧</div>
+              <div class="lbl">可免費換地瓜／熟菜</div>
+            </div>
+            <div class="fact-pill">
+              <div class="num">透明標示</div>
+              <div class="lbl">每盒蛋白質與熱量</div>
+            </div>
+          </div>
+          <div class="hero-actions">
+            <a href="#boards" class="btn btn-primary btn-lg">逛逛日常飲食看板</a>
+            <a href="https://imenu.com.tw/SMOKO" target="_blank" rel="noopener" class="btn btn-outline btn-lg">直接線上點餐 →</a>
+          </div>
+          <p class="hero-note">週一至週五午餐 11:00–14:00｜週一至週四晚餐 17:00–19:00｜支援 LINE Pay、街口支付、信用卡</p>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-photo-main">
+            <img src="assets/item_1779481.png" alt="椒鹽慢烤鱸魚餐實拍" />
+            <div class="photo-caption">
+              <strong>椒鹽慢烤鱸魚餐</strong>
+              <span>蛋白質 38g · $160</span>
+            </div>
+          </div>
+          <div class="hero-photo-stack">
+            <div class="hero-photo-sub">
+              <img src="assets/item_128212.jpg" alt="香料舒肥雞胸餐實拍" />
+              <div class="photo-caption">
+                <strong>香料舒肥雞胸餐</strong>
+                <span>33g · $130</span>
+              </div>
+            </div>
+            <div class="hero-photo-sub">
+              <img src="assets/item_323435.jpg" alt="去骨厚切鮭魚餐實拍" />
+              <div class="photo-caption">
+                <strong>去骨厚切鮭魚餐</strong>
+                <span>31g · $185</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="boards" class="section section-warm">
+      <div class="container">
+        <div class="section-head row">
+          <div>
+            <div class="section-kicker">DAILY NUTRITION BOARDS</div>
+            <h2 class="section-title">日常飲食看板</h2>
+            <p class="section-desc">不說教、不背公式。點開三個最常遇到的外食情境，看看怎麼搭、怎麼吃，點一下就能對應到今天的真實餐盒。</p>
+          </div>
+          <a href="#menu" class="btn btn-outline btn-sm">直接看全部 12 款餐盒 ↓</a>
+        </div>
+
+        <div class="board-tabs" role="tablist">
+          <button class="board-tab active" data-board="glucose" role="tab" aria-selected="true">
+            <span class="tab-num">BOARD 01</span>
+            <span class="tab-title">血糖波動與進食節奏</span>
+            <span class="tab-sub">吃完午餐不想昏昏欲睡？試試順序與主食微調</span>
+          </button>
+          <button class="board-tab" data-board="protein" role="tab" aria-selected="false">
+            <span class="tab-num">BOARD 02</span>
+            <span class="tab-title">外食蛋白質怎麼選</span>
+            <span class="tab-sub">依今天的生活節奏，一眼對照真實蛋白質克數</span>
+          </button>
+          <button class="board-tab" data-board="habit" role="tab" aria-selected="false">
+            <span class="tab-num">BOARD 03</span>
+            <span class="tab-title">怎麼吃才容易每天持續</span>
+            <span class="tab-sub">一盒幫你配好蔬菜、雜糧與主菜，自由微調不費力</span>
+          </button>
+        </div>
+
+        <div id="panel-glucose" class="board-panel active" role="tabpanel">
+          <div class="board-grid-2">
+            <div>
+              <h3 style="font-family:var(--font-serif);font-size:22px;margin-bottom:6px;">進食順序小習慣：先菜、再肉、最後飯</h3>
+              <p style="font-size:14.5px;color:var(--ink-muted);">
+                同樣一份餐盒，只是調整入口順序，就能讓消化節奏更平緩。不用少吃一餐，也不用算複雜的數字。
+              </p>
+              <div class="rhythm-steps">
+                <div class="rhythm-step">
+                  <div class="rhythm-badge">1</div>
+                  <h4>先吃蔬菜</h4>
+                  <p>先用餐盒裡的綜合蔬菜與膳食纖維墊底，放慢後續碳水吸收速度。</p>
+                </div>
+                <div class="rhythm-step">
+                  <div class="rhythm-badge">2</div>
+                  <h4>再吃蛋白質</h4>
+                  <p>接著吃雞胸、鱸魚、雞腿或豆腐等主菜，建立扎實飽足感。</p>
+                </div>
+                <div class="rhythm-step">
+                  <div class="rhythm-badge">3</div>
+                  <h4>最後吃雜糧／地瓜</h4>
+                  <p>最後搭配 6 種雜糧飯或地瓜，午後精神比較不容易大起大落。</p>
+                </div>
+              </div>
+
+              <div style="font-size:13.5px;font-weight:700;color:var(--ink);margin-top:8px;">
+                點選日日煮夫的免費主食客製（皆 $0 加價），看看午後體感差異：
+              </div>
+              <div class="staple-pills" id="staplePills">
+                <button class="pill-btn active" data-staple="standard">標準飯量（雜糧飯）</button>
+                <button class="pill-btn" data-staple="less">少飯</button>
+                <button class="pill-btn" data-staple="sweetpotato">飯換地瓜</button>
+                <button class="pill-btn" data-staple="veggie">飯換熟菜</button>
+              </div>
+
+              <div style="display:flex;flex-wrap:wrap;gap:10px;">
+                <a href="https://lin.ee/i9LHHXV" target="_blank" rel="noopener" class="btn btn-line btn-sm">LINE 下單並選擇客製</a>
+                <a href="https://imenu.com.tw/SMOKO" target="_blank" rel="noopener" class="btn btn-outline btn-sm">電腦版看餐盒選項</a>
+              </div>
+              <p class="disclaimer">※ 以上為一般日常飲食節奏概念示意，非醫療建議；實際身體反應因個人體質與活動量而異。</p>
+            </div>
+
+            <div class="curve-card">
+              <div class="curve-header">
+                <strong id="curveTitle" style="font-family:var(--font-serif);font-size:17px;">標準飯量｜穩定均衡型</strong>
+                <span class="curve-tag" id="curveTag">適合一般上班日・需要整天體力</span>
+              </div>
+              <div class="curve-svg-wrap">
+                <svg viewBox="0 0 360 150" width="100%" aria-label="餐後血糖節奏概念示意圖">
+                  <line x1="28" y1="25" x2="345" y2="25" stroke="#EFECE5" stroke-width="1" />
+                  <line x1="28" y1="65" x2="345" y2="65" stroke="#EFECE5" stroke-width="1" />
+                  <line x1="28" y1="105" x2="345" y2="105" stroke="#E2DCD0" stroke-width="1" />
+                  <path d="M 28 105 C 70 105, 90 18, 132 22 C 175 26, 200 122, 250 116 C 295 111, 320 106, 345 106"
+                        fill="none" stroke="#D3B8A8" stroke-width="2" stroke-dasharray="5 4" />
+                  <path id="curvePath" d="M 28 105 C 75 105, 115 62, 165 64 C 220 66, 265 92, 345 96"
+                        fill="none" stroke="#2F4838" stroke-width="3.2" stroke-linecap="round" />
+                  <text x="28" y="136" font-size="10.5" fill="#8C877C">開動</text>
+                  <text x="128" y="136" font-size="10.5" fill="#8C877C">餐後 1 小時</text>
+                  <text x="230" y="136" font-size="10.5" fill="#8C877C">餐後 2–3 小時</text>
+                  <text x="315" y="136" font-size="10.5" fill="#8C877C">傍晚</text>
+                </svg>
+                <div class="curve-legend">
+                  <span><i class="dot" style="background:#2F4838;"></i>目前所選客製搭配（概念曲線）</span>
+                  <span><i class="dot" style="background:#D3B8A8;"></i>單吃精緻澱粉常見起伏（對照）</span>
+                </div>
+              </div>
+              <p id="curveDesc" style="font-size:13.5px;color:var(--ink-muted);">
+                6 種雜糧飯本身就比純白飯更有嚼勁與纖維感。先吃蔬菜與主菜、最後配標準飯量，飽足感能穩穩撐到下班。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div id="panel-protein" class="board-panel" role="tabpanel">
+          <div style="margin-bottom:16px;">
+            <h3 style="font-family:var(--font-serif);font-size:22px;margin-bottom:6px;">點選今天的情境，直接高亮對應餐盒</h3>
+            <p style="font-size:14.5px;color:var(--ink-muted);">
+              以下所有蛋白質與熱量數字，皆直接來自日日煮夫線上點餐系統的真實標示。點任一情境會自動篩選下方菜單。
+            </p>
+          </div>
+
+          <div class="protein-scenarios" id="proteinScenarios">
+            <button class="scenario-btn active" data-scenario="daily">
+              <div class="s-range">25g – 33g 蛋白質</div>
+              <div class="s-title">日常上班族</div>
+              <div class="s-desc">吃得飽又不膩口，每天輪著吃</div>
+            </button>
+            <button class="scenario-btn" data-scenario="lean">
+              <div class="s-range">33g – 38g 蛋白質</div>
+              <div class="s-title">清爽高蛋白</div>
+              <div class="s-desc">熱量 500 kcal 內、蛋白質更有感</div>
+            </button>
+            <button class="scenario-btn" data-scenario="heavy">
+              <div class="s-range">72g – 81g 蛋白質</div>
+              <div class="s-title">運動加量（無飯）</div>
+              <div class="s-desc">雙倍主菜份量，高蛋白無飯餐盒</div>
+            </button>
+            <button class="scenario-btn" data-scenario="veggie">
+              <div class="s-range">16g 蛋白質 · 436 kcal</div>
+              <div class="s-title">想吃清爽蔬食</div>
+              <div class="s-desc">不吃肉也很均衡的方便素選擇</div>
+            </button>
+          </div>
+
+          <div class="board-grid-2" style="align-items:start;">
+            <div class="protein-bars" id="proteinBars"></div>
+            <div class="curve-card">
+              <div>
+                <span class="curve-tag" id="scenarioBadge">日常上班族推薦</span>
+                <h4 id="scenarioHeadline" style="font-family:var(--font-serif);font-size:19px;margin:10px 0 6px;">一餐 25–33g，輕鬆達到日常基準</h4>
+                <p id="scenarioCopy" style="font-size:14px;color:var(--ink-muted);">
+                  多數外食便當容易澱粉偏多、蛋白質偏少。日日煮夫的健康調控餐盒把主菜與配菜比例拉穩，豬肉、雞胸、雞腿、鮭魚、牛排天天換也不會膩。
+                </p>
+              </div>
+              <div style="display:flex;flex-wrap:wrap;gap:10px;padding-top:6px;">
+                <button class="btn btn-primary btn-sm" id="applyScenarioToMenu">在下方菜單篩選這組餐盒 ↓</button>
+                <a href="https://imenu.com.tw/SMOKO" target="_blank" rel="noopener" class="btn btn-outline btn-sm">直接去線上訂餐</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="panel-habit" class="board-panel" role="tabpanel">
+          <div class="board-grid-2">
+            <div>
+              <h3 style="font-family:var(--font-serif);font-size:22px;margin-bottom:6px;">不用咬牙堅持，一盒幫你把麻煩事都做完</h3>
+              <p style="font-size:14.5px;color:var(--ink-muted);margin-bottom:18px;">
+                健康飲食最難的從來不是知道怎麼吃，而是每天採買、備料、算份量。我們把這四件事收進同一個餐盒裡：
+              </p>
+              <div class="habit-pillars">
+                <div class="pillar-card">
+                  <div class="p-kicker">多樣蔬果</div>
+                  <h4>約 10 種蔬菜</h4>
+                  <p>不用一次買十種菜怕放到壞，打開餐盒就能吃到多樣配色與纖維。</p>
+                </div>
+                <div class="pillar-card">
+                  <div class="p-kicker">原型穀物</div>
+                  <h4>6 種雜糧底</h4>
+                  <p>吃膩飯或想調整碳水？點餐時直接免費選「少飯、換地瓜、換熟菜」。</p>
+                </div>
+                <div class="pillar-card">
+                  <div class="p-kicker">少油少鹽</div>
+                  <h4>舒肥與慢烤提味</h4>
+                  <p>靠香料與火候留住食材原本的鮮嫩，不必靠重油重醬下飯。</p>
+                </div>
+                <div class="pillar-card">
+                  <div class="p-kicker">彈性微調</div>
+                  <h4>餐盒優惠加購</h4>
+                  <p>今天比較餓或想喝熱湯？可加購冷滷蛋 $20、綜合蔬菜 $40 或香菇燉雞湯 $50。</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="combo-box">
+              <div>
+                <span class="curve-tag">今天怎麼搭？快速試算</span>
+                <h4 style="font-family:var(--font-serif);font-size:18px;margin-top:8px;">挑一份今天的日常組合</h4>
+              </div>
+              <div>
+                <label for="comboMeal">1. 選擇主餐餐盒</label>
+                <select id="comboMeal" class="combo-select"></select>
+              </div>
+              <div>
+                <label for="comboStaple">2. 主食客製（免費）</label>
+                <select id="comboStaple" class="combo-select">
+                  <option value="標準飯量">標準飯量（+$0）</option>
+                  <option value="少飯">少飯（+$0）</option>
+                  <option value="飯換地瓜">飯換地瓜（+$0）</option>
+                  <option value="飯換熟菜">飯換熟菜（+$0）</option>
+                </select>
+              </div>
+              <div>
+                <label for="comboAddon">3. 餐盒優惠加購（選配）</label>
+                <select id="comboAddon" class="combo-select">
+                  <option value="0|不加購">不加購</option>
+                  <option value="20|冷滷蛋">冷滷蛋（+$20）</option>
+                  <option value="15|高纖穀物飯">高纖穀物飯（+$15）</option>
+                  <option value="35|黃金地瓜">黃金地瓜（+$35）</option>
+                  <option value="40|綜合蔬菜">綜合蔬菜（+$40）</option>
+                  <option value="50|香菇燉雞湯">香菇燉雞湯（+$50）</option>
+                </select>
+              </div>
+              <div class="combo-summary">
+                <div>
+                  <div style="font-size:12px;color:var(--ink-muted);" id="comboNut">餐盒基準：蛋白質 33g / 459kcal</div>
+                  <div style="font-size:13px;font-weight:600;" id="comboLabel">香料舒肥雞胸餐・標準飯量</div>
+                </div>
+                <div class="combo-price" id="comboPrice">$130</div>
+              </div>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;">
+                <a href="https://lin.ee/i9LHHXV" target="_blank" rel="noopener" class="btn btn-line btn-sm" style="flex:1;">手機 LINE 訂餐</a>
+                <a href="https://imenu.com.tw/SMOKO" target="_blank" rel="noopener" class="btn btn-primary btn-sm" style="flex:1;">電腦版下單</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="section">
+      <div class="container">
+        <div class="section-head row">
+          <div>
+            <div class="section-kicker">REAL MENU · LIVE PRICING</div>
+            <h2 class="section-title">日日煮夫真實菜單</h2>
+            <p class="section-desc">所有品名、實拍照片、價格與蛋白質／熱量標示皆同步自官方線上點餐系統。點任一張卡片可查看客製選項並直接下單。</p>
+          </div>
+        </div>
+
+        <div class="menu-controls">
+          <div class="filter-tabs" id="menuFilterTabs">
+            <button class="filter-tab active" data-filter="all">全部餐盒 (12)</button>
+            <button class="filter-tab" data-filter="健康調控餐盒">健康調控餐盒 (10)</button>
+            <button class="filter-tab" data-filter="高蛋白餐盒">高蛋白餐盒 (2)</button>
+            <button class="filter-tab" data-filter="alacarte">單點主食與其他單品</button>
+          </div>
+        </div>
+
+        <div class="active-board-banner" id="activeBoardBanner">
+          <span id="activeBoardText">已依情境高亮對應餐盒</span>
+          <button class="btn btn-outline btn-sm" id="clearBoardFilter">顯示全部餐盒</button>
+        </div>
+
+        <div class="menu-grid" id="mealGrid"></div>
+        <div class="simple-grid" id="alacarteGrid" style="display:none;"></div>
+      </div>
+    </section>
+
+    <section id="info" class="section section-warm">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">STORE &amp; DELIVERY</div>
+          <h2 class="section-title">營業時間、外送門檻與訂餐方式</h2>
+          <p class="section-desc">自取請提早下單、按時取餐；外送請留意截單時間，團體訂餐或客製餐盒歡迎提前聯繫客服。</p>
+        </div>
+
+        <div class="info-grid">
+          <div class="info-card">
+            <h3>門市與營業資訊</h3>
+            <div class="info-list">
+              <div class="info-row"><span class="k">店名</span><span>日日煮夫（默憩工作室）</span></div>
+              <div class="info-row"><span class="k">地址</span><span>臺北市中山區新生北路三段 72 號</span></div>
+              <div class="info-row"><span class="k">客服電話</span><span><a href="tel:0958737074" style="color:var(--forest);font-weight:600;">0958-737-074</a></span></div>
+              <div class="info-row">
+                <span class="k">營業時間</span>
+                <span>
+                  週一至週五 11:00–14:00（外送・外帶・自取）<br />
+                  週一至週四 17:00–19:00（外帶・自取）<br />
+                  週六日、國定假日公休（團體訂餐另洽）
+                </span>
+              </div>
+              <div class="info-row"><span class="k">線上預約</span><span>每日 00:00–23:59 開放預訂</span></div>
+              <div class="info-row">
+                <span class="k">付款方式</span>
+                <span>
+                  自取：取餐付款、信用卡、LINE Pay、街口支付<br />
+                  外送：信用卡、LINE Pay、街口支付
+                </span>
+              </div>
+            </div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:22px;">
+              <a href="https://lin.ee/i9LHHXV" target="_blank" rel="noopener" class="btn btn-line" style="flex:1;">手機 LINE 訂餐</a>
+              <a href="https://imenu.com.tw/SMOKO" target="_blank" rel="noopener" class="btn btn-primary" style="flex:1;">電腦版線上訂餐</a>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <h3>外送起送與免運標準</h3>
+            <p style="font-size:13.5px;color:var(--ink-muted);margin-bottom:10px;">
+              為安排外送路線，外送請於前一日 18:00 前（或當日 10:00 前）下單，里程以煮夫工作室起算並以系統試算為主。
+            </p>
+            <table class="delivery-table">
+              <thead>
+                <tr>
+                  <th>距離範圍</th>
+                  <th>起送金額</th>
+                  <th>運費</th>
+                  <th>免運門檻</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>晴光市場周邊（1 km 內）</strong></td>
+                  <td>$240</td>
+                  <td>免運</td>
+                  <td><strong>滿 $240 免運</strong></td>
+                </tr>
+                <tr>
+                  <td>1 – 2 公里</td>
+                  <td>$240</td>
+                  <td>$40</td>
+                  <td>滿 $500 免運</td>
+                </tr>
+                <tr>
+                  <td>2 – 5 公里</td>
+                  <td>$400</td>
+                  <td>$50</td>
+                  <td>滿 $600 免運</td>
+                </tr>
+                <tr>
+                  <td>5 – 8 公里</td>
+                  <td>$550</td>
+                  <td>$70</td>
+                  <td>滿 $800 免運</td>
+                </tr>
+                <tr>
+                  <td>8 – 11 公里</td>
+                  <td>$700</td>
+                  <td>$100</td>
+                  <td>滿 $1,000 免運</td>
+                </tr>
+              </tbody>
+            </table>
+            <p style="font-size:12.5px;color:var(--ink-light);margin-top:12px;">
+              其他範圍、企業團體訂餐、客製餐盒，請提前透過 LINE 或電話聯繫客服。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="assets/logo.png" alt="日日煮夫" />
+          <div>
+            <div class="footer-quote">把健康，變成每天的習慣。</div>
+            <div style="font-size:13.5px;color:rgba(239,236,229,0.82);margin-top:2px;">好好吃飯・日日健康｜臺北市中山區新生北路三段 72 號</div>
+          </div>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <a href="https://lin.ee/i9LHHXV" target="_blank" rel="noopener" class="btn btn-line">手機 LINE 訂餐</a>
+          <a href="https://imenu.com.tw/SMOKO" target="_blank" rel="noopener" class="btn btn-gold">電腦版線上訂餐</a>
+        </div>
+      </div>
+      <div class="footer-meta">
+        <span>© 日日煮夫（默憩工作室）</span>
+        <span>餐點品項、價格與供應狀況以官方線上點餐系統即時顯示為準</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-order-bar">
+    <a href="https://lin.ee/i9LHHXV" target="_blank" rel="noopener" class="btn btn-line btn-sm">手機 LINE 訂餐</a>
+    <a href="https://imenu.com.tw/SMOKO" target="_blank" rel="noopener" class="btn btn-primary btn-sm">電腦版訂餐</a>
+  </div>
+
+  <div class="modal-backdrop" id="mealModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modalClose" aria-label="關閉">×</button>
+      <img id="modalImg" class="modal-img" src="" alt="" />
+      <div class="modal-content">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;">
+          <div>
+            <span id="modalCat" style="font-size:12px;font-weight:700;color:var(--gold-deep);"></span>
+            <h3 id="modalTitle" style="font-family:var(--font-serif);font-size:22px;margin-top:2px;"></h3>
+          </div>
+          <div id="modalPrice" style="font-size:22px;font-weight:700;color:var(--forest);"></div>
+        </div>
+        <div id="modalMacros" class="meal-macros" style="margin:10px 0;"></div>
+        <p id="modalDesc" style="font-size:14.5px;color:var(--ink-muted);"></p>
+
+        <div class="modal-options-box" id="modalOptionsBox">
+          <h5>免費主食客製（健康調控餐盒適用）</h5>
+          <div class="opt-tags">
+            <span class="opt-tag">標準飯量</span>
+            <span class="opt-tag">少飯</span>
+            <span class="opt-tag">飯換地瓜</span>
+            <span class="opt-tag">飯換熟菜</span>
+          </div>
+          <h5 style="margin-top:12px;">餐盒優惠加購</h5>
+          <div class="opt-tags">
+            <span class="opt-tag">高纖穀物飯 +$15</span>
+            <span class="opt-tag">冷滷蛋 +$20</span>
+            <span class="opt-tag">黃金地瓜 +$35</span>
+            <span class="opt-tag">綜合蔬菜 +$40</span>
+            <span class="opt-tag">香菇燉雞湯 +$50</span>
+          </div>
+        </div>
+
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;">
+          <a href="https://lin.ee/i9LHHXV" target="_blank" rel="noopener" class="btn btn-line" style="flex:1;">手機 LINE 立即訂餐</a>
+          <a href="https://imenu.com.tw/SMOKO" target="_blank" rel="noopener" class="btn btn-primary" style="flex:1;">電腦版線上訂餐</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
